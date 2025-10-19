@@ -2,9 +2,7 @@
 
 Adds a small button in Bumble's list view to unmatch a conversation with a single click.
 
-Status: Prototype scaffolding. The unmatch action is currently simulated; we will implement the real flow next.
-
-## Install (Load unpacked)
+## Dev Installation (Load unpacked) 
 
 1. Build not required. Files are plain JS/CSS/HTML.
 2. Open Chrome and go to `chrome://extensions`.
@@ -28,10 +26,3 @@ Status: Prototype scaffolding. The unmatch action is currently simulated; we wil
 - Format: `npm run format`
 
 We avoid remote telemetry; no data leaves your device.
-
-## Next Steps
-
-- Implement the actual unmatch flow (UI automation or Bumble API endpoint)
-- Refine DOM selectors for list view and conversation items
-- Add icons and branding
-- Write tests and a manual QA checklist

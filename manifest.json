@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Bumble One-Click Unmatch",
+  "version": "0.1.0",
+  "description": "Adds a small button in Bumble's list view to unmatch a conversation with a single click.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://bumble.com/*",
+    "https://*.bumble.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://bumble.com/*", "https://*.bumble.com/*"],
+      "js": ["src/content/content.js"],
+      "css": ["src/content/styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "action": {
+    "default_title": "Bumble Unmatch",
+    "default_popup": "src/popup/popup.html"
+  },
+  "options_page": "src/options/options.html"
+}

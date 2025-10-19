@@ -1,0 +1,19 @@
+/* Styles for the injected Unmatch button */
+.bumble-unmatch-btn {
+  margin-left: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  line-height: 1;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: #fff5f5;
+  color: #b00020;
+  cursor: pointer;
+}
+.bumble-unmatch-btn:hover {
+  background: #ffe3e3;
+}
+.bumble-unmatch-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
